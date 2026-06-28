@@ -182,6 +182,3 @@ Give this repository a ⭐ on GitHub.
 
 ---
 
-## 📄 License
-
-This project is released under the MIT License.
